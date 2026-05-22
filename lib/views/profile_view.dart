@@ -52,7 +52,6 @@ class ProfileView extends StatelessWidget {
           child: Column(
             children: [
               const SizedBox(height: 16),
-              // Avatar huruf pertama username
               CircleAvatar(
                 radius: 48,
                 backgroundColor: const Color(0xFF1A237E),
@@ -66,7 +65,6 @@ class ProfileView extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 16),
-              // Username
               Text(
                 username,
                 style: const TextStyle(
@@ -75,7 +73,6 @@ class ProfileView extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 24),
-              // House dipilih
               if (selectedHouse.isNotEmpty)
                 Text(
                   selectedHouse,
@@ -91,7 +88,6 @@ class ProfileView extends StatelessWidget {
                   style: TextStyle(fontSize: 14, color: Colors.grey[500]),
                 ),
               const SizedBox(height: 32),
-              // Kesan & Pesan card - gaya sama seperti detail karakter
               Card(
                 elevation: 2,
                 shape: RoundedRectangleBorder(
@@ -111,7 +107,6 @@ class ProfileView extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 32),
-              // Tombol Logout
               SizedBox(
                 width: double.infinity,
                 child: ElevatedButton(
