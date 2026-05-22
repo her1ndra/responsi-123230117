@@ -47,7 +47,6 @@ class HomeView extends StatelessWidget {
         child: Column(
           children: [
             const SizedBox(height: 8),
-            // Row: Spells & Houses
             Row(
               children: [
                 Expanded(
@@ -68,7 +67,6 @@ class HomeView extends StatelessWidget {
               ],
             ),
             const SizedBox(height: 16),
-            // Profile card (centered, half width)
             Row(
               mainAxisAlignment: MainAxisAlignment.center,
               children: [

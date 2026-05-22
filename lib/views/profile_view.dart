@@ -101,18 +101,11 @@ class ProfileView extends StatelessWidget {
                   padding: const EdgeInsets.symmetric(vertical: 8),
                   child: Column(
                     children: [
-                      _buildRow(
-                          'Kesan',
-                          'Praktikum TPM sangat menarik dan menantang. '
-                              'Banyak ilmu baru didapat terutama dalam '
-                              'pengembangan aplikasi mobile menggunakan Flutter.'),
+                      _buildRow('Kesan',
+                          'Praktikum TPM ini sangat seru dan menarik karena saya bisa belajar banyak hal baru tentang pembuatan aplikasi mobile.'),
                       const Divider(height: 1, indent: 16, endIndent: 16),
-                      _buildRow(
-                          'Pesan',
-                          'Semoga materi praktikum ke depannya semakin '
-                              'berkembang mengikuti teknologi terbaru. '
-                              'Terima kasih untuk para asisten yang sudah '
-                              'membimbing dengan sabar.'),
+                      _buildRow('Pesan',
+                          'Sehat sehat buat mas aslab dan teman teman semua, semoga kita bisa sukses selalu dan lulus dengan nilai yang memuaskan.'),
                     ],
                   ),
                 ),

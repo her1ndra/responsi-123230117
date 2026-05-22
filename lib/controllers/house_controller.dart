@@ -39,7 +39,6 @@ class HouseController extends GetxController {
   Future<void> selectHouse(String houseName) async {
     final prefs = await SharedPreferences.getInstance();
     if (selectedHouse.value == houseName) {
-      // Deselect
       await prefs.remove(_keySelectedHouse);
       selectedHouse.value = '';
     } else {
